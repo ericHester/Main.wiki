@@ -13,10 +13,25 @@ Intro text
 ## Bioinformatic Scripts <a name="BioinformaticScripts"></a>
 
 ### countCharAlign.py <a name="countCharAlign.py"></a>
-Text
+Introduction: Counts a given special character (-c argument) per position in a single line fasta formatted alignment file.
+
+Link: [Here](https://github.com/ericHester/Projects/blob/master/Scripts/bioinformatics_scripts/countCharAlign.py)
+
+Usage: `python countCharAlign.py -i inputFasta -o output -c '.'`
 
 ### getPositionsChar.py <a name="getPositionsChar.py"></a>
-Text
+Introduction: Finds the flanking position where the given special character stops (and sequence begins) end ends (and sequence stops). Outputs a tab delimited file with the sequence header, start position of sequence, end position of sequence.
+
+Link: [Here](https://github.com/ericHester/Projects/blob/master/Scripts/bioinformatics_scripts/getPositionsChar.py)
+
+Usage: `python getPositionChar.py -i inputFasta -o output -c '.'`
+
 
 ### convert_Single_Line.sh <a name="convert_Single_Line.sh"></a>
-Text
+Introduction: Converts from a multi-lined fasta format to a single-lined fasta format.
+
+Link: [Here](https://github.com/ericHester/Projects/blob/master/Scripts/bioinformatics_scripts/convert_single_line.sh)
+
+Usage: `bash convert_Single_Line.sh fastaInput > Output`
+
+
