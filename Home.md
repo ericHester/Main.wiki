@@ -5,7 +5,7 @@
     2. [getPositionsChar.py](#getPositionsChar.py)
     3. [convert_Single_Line.sh](#convert_Single_Line.sh)
 3. [Microfluidics](#microfluidics)
-    1. [micGrowthSim](#micGrowthSim.py)
+    1. [micGrowthSim.py](#micGrowthSim.py)
     2. [detectAndCropCircle.py](#detectAndCropCircle.py)
 
 ## Introduction <a name="introduction"></a>
