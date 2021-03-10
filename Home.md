@@ -38,12 +38,14 @@ Link: [Here](https://github.com/ericHester/Main/blob/main/bioinformatic_scripts/
 ## Microfludics <a name="microfluidics"></a>
 
 ### micGrowthSim.py <a name="micGrowthSim.py"></a>
+Introduction: A simulation for to find out probabilities that we will detect microbial species based on their relative abundance in the sample of origin.
 
 Link: [Here](https://github.com/ericHester/Main/blob/main/microfluidics/sims/micGrowthSim.py)
 
 Usage: `python micGrowthSim.py`
 
 ### detectAndCropCircle.py <a name="detectAndCropCircle.py"></a>
+Introduction: A program that detects circles in an image, crops the sub-image, and writes it to file. 
 
 Link: [Here](https://github.com/ericHester/Main/blob/main/microfluidics/code/detectAndCropCircle.py)
 
