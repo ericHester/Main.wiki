@@ -39,12 +39,12 @@ Link: [Here](https://github.com/ericHester/Projects/blob/master/Main/bioinformat
 
 ### micGrowthSim.py <a name="micGrowthSim.py"></a>
 
-Link: [Here](https://github.com/ericHester/Projects/blob/master/Main/microfluidics/sims/micGrowthSim.py)
+Link: [Here](https://github.com/ericHester/Main/blob/microfluidics/sims/micGrowthSim.py)
 
 Usage: `python micGrowthSim.py`
 
 ### detectAndCropCircle.py <a name="detectAndCropCircle.py"></a>
 
-Link: [Here](https://github.com/ericHester/Projects/blob/master/Main/microfluidics/code/detectAndCropCircle.py)
+Link: [Here](https://github.com/ericHester/Main/blob/main/microfluidics/code/detectAndCropCircle.py)
 
 Usage: `python detectAndCropCircle.py -i inputImageDirectory -o outputDirectory`
