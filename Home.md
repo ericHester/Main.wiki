@@ -16,14 +16,14 @@ Intro text
 ### countCharAlign.py <a name="countCharAlign.py"></a>
 Introduction: Counts a given special character (-c argument) per position in a single line fasta formatted alignment file.
 
-Link: [Here](https://github.com/ericHester/Projects/blob/master/Main/bioinformatics_scripts/countCharAlign.py)
+Link: [Here](https://github.com/ericHester/Main/blob/main/bioinformatics_scripts/countCharAlign.py)
 
 Usage: `python countCharAlign.py -i inputFasta -o output -c '.'`
 
 ### getPositionsChar.py <a name="getPositionsChar.py"></a>
 Introduction: Finds the flanking position where the given special character stops (and sequence begins) end ends (and sequence stops). Outputs a tab delimited file with the sequence header, start position of sequence, end position of sequence.
 
-Link: [Here](https://github.com/ericHester/Projects/blob/master/Main/bioinformatics_scripts/getPositionsChar.py)
+Link: [Here](https://github.com/ericHester/Main/blob/main/bioinformatics_scripts/getPositionsChar.py)
 
 Usage: `python getPositionChar.py -i inputFasta -o output -c '.'`
 
@@ -31,7 +31,7 @@ Usage: `python getPositionChar.py -i inputFasta -o output -c '.'`
 ### convert_Single_Line.sh <a name="convert_Single_Line.sh"></a>
 Introduction: Converts from a multi-lined fasta format to a single-lined fasta format.
 
-Link: [Here](https://github.com/ericHester/Projects/blob/master/Main/bioinformatics_scripts/convert_single_line.sh)
+Link: [Here](https://github.com/ericHester/Main/blob/main/bioinformatics_scripts/convert_single_line.sh)
 
 
 
@@ -39,7 +39,7 @@ Link: [Here](https://github.com/ericHester/Projects/blob/master/Main/bioinformat
 
 ### micGrowthSim.py <a name="micGrowthSim.py"></a>
 
-Link: [Here](https://github.com/ericHester/Main/blob/microfluidics/sims/micGrowthSim.py)
+Link: [Here](https://github.com/ericHester/Main/blob/main/microfluidics/sims/micGrowthSim.py)
 
 Usage: `python micGrowthSim.py`
 
